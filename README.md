@@ -1,0 +1,1 @@
+# kolekta-privacy-policy
